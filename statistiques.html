@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statistiques officielles | Abdou FC</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%90%92%3C/text%3E%3C/svg%3E">
+    <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+<header>
+    <div class="logo">🥅 ABDOU FC</div>
+    <h1>Les statistiques</h1>
+    <p class="subtitle">Les chiffres ne mentent jamais... malheureusement !</p>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="statistiques.html">Statistiques</a></li>
+            <li><a href="famille.html">La famille</a></li>
+            <li><a href="son-papa.html">Jojo</a></li>
+            <li><a href="sa-maman.html">Rihab</a></li>
+            <li><a href="asmae.html" class="nav-new">Asmae ✨</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section class="stats-hero">
+        <h2>📊 Le bilan de la saison</h2>
+        <p>Une saison exceptionnelle pour les attaquants adverses !</p>
+
+        <div class="stats">
+            <div class="stat">
+                <strong id="goals">127</strong>
+                <span>Buts encaissés</span>
+            </div>
+
+            <div class="stat">
+                <strong id="saves">3</strong>
+                <span>Arrêts décisifs</span>
+            </div>
+
+            <div class="stat">
+                <strong>0</strong>
+                <span>Clean sheets</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>🎯 Compétences du gardien</h2>
+
+        <div class="skill">
+            <div><span>Arrêts réflexes</span><strong>4%</strong></div>
+            <div class="progress"><span style="width: 4%"></span></div>
+        </div>
+
+        <div class="skill">
+            <div><span>Plongeons spectaculaires</span><strong>98%</strong></div>
+            <div class="progress"><span style="width: 98%"></span></div>
+        </div>
+
+        <div class="skill">
+            <div><span>Ballons relâchés</span><strong>100%</strong></div>
+            <div class="progress"><span style="width: 100%"></span></div>
+        </div>
+
+        <div class="skill">
+            <div><span>Confiance en soi</span><strong>200%</strong></div>
+            <div class="progress"><span style="width: 100%"></span></div>
+        </div>
+
+        <div class="skill">
+            <div><span>Excuses après le match</span><strong>1000%</strong></div>
+            <div class="progress"><span style="width: 100%"></span></div>
+        </div>
+    </section>
+
+    <section>
+        <h2>🏆 Les records historiques</h2>
+
+        <div class="record">
+            <span>⚽</span>
+            <div>
+                <strong>Le record du siècle</strong>
+                <p>7 buts encaissés en seulement 12 minutes.</p>
+            </div>
+        </div>
+
+        <div class="record">
+            <span>🧤</span>
+            <div>
+                <strong>Les gants magiques</strong>
+                <p>Un ballon sur deux arrive à traverser les mains.</p>
+            </div>
+        </div>
+
+        <div class="record">
+            <span>😂</span>
+            <div>
+                <strong>Le mental d'acier</strong>
+                <p>Après 5 buts encaissés, Abdou demande encore à jouer.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>⚔️ Abdou VS Asmae (3 ans et demi)</h2>
+        <div class="record"><span>🧤</span><div><strong>Arrêts</strong><p>Abdou : 3 sur 127 tirs. Asmae : 100 %, elle attrape et ne lâche plus.</p></div></div>
+        <div class="record"><span>🗣️</span><div><strong>Gestion de crise</strong><p>Abdou : « c'était pas ma faute ». Asmae : « pourquoi ? » (x 47, sans pause).</p></div></div>
+        <div class="record"><span>😤</span><div><strong>Autorité à la maison</strong><p>Abdou : 4 %. Asmae : Jojo cède au troisième regard, Rihab au deuxième.</p></div></div>
+    </section>
+
+    <section class="match-simulator">
+        <h2>🎮 Simulateur de match</h2>
+
+        <p>Tu veux connaître les prochaines performances d'Abdou ?</p>
+
+        <button id="simulate">Lancer un nouveau match ⚽</button>
+        <button id="reset" class="btn btn-ghost">Effacer la honte 🧽</button>
+
+        <p id="match-result" aria-live="polite">
+            En attente du coup d'envoi...
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Abdou FC — Statistiques certifiées par personne !</p>
+</footer>
+
+<script>
+    const goalsElement = document.getElementById('goals');
+    const savesElement = document.getElementById('saves');
+    const resultElement = document.getElementById('match-result');
+
+    const simulateButton = document.getElementById('simulate');
+
+    let goals = Number(localStorage.getItem('abdouGoals')) || 127;
+    let saves = Number(localStorage.getItem('abdouSaves')) || 3;
+
+    goalsElement.textContent = goals;
+    savesElement.textContent = saves;
+
+    simulateButton.addEventListener('click', () => {
+        const conceded = Math.floor(Math.random() * 6) + 1;
+        const stopped = Math.floor(Math.random() * 2);
+
+        goals += conceded;
+        saves += stopped;
+
+        localStorage.setItem('abdouGoals', goals);
+        localStorage.setItem('abdouSaves', saves);
+
+        goalsElement.textContent = goals;
+        savesElement.textContent = saves;
+
+        resultElement.textContent =
+            `Match terminé ! Abdou a encaissé ${conceded} buts et réalisé ${stopped} arrêt(s). ${window.reaction(conceded)}`;
+
+        resultElement.dataset.n = conceded;
+
+        resultElement.classList.remove('result-animation');
+        void resultElement.offsetWidth;
+        resultElement.classList.add('result-animation');
+    });
+
+    document.getElementById('reset').addEventListener('click', () => {
+        goals = 0; saves = 0;
+        localStorage.removeItem('abdouGoals'); localStorage.removeItem('abdouSaves');
+        goalsElement.textContent = 0; savesElement.textContent = 0;
+        resultElement.textContent = 'Compteurs remis à zéro. Rihab, elle, n\'a rien oublié. 👀';
+    });
+</script>
+
+</body>
+</html>
