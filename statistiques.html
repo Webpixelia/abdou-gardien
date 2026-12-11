@@ -142,6 +142,16 @@
 
     const simulateButton = document.getElementById('simulate');
 
+    window.refreshMatchResult = () => {
+        if (resultElement.dataset.conceded === undefined) return;
+        const conceded = Number(resultElement.dataset.conceded);
+        const stopped = Number(resultElement.dataset.stopped);
+        const summary = document.documentElement.lang === 'fr'
+            ? `Match terminé ! Abdou a encaissé ${conceded} buts et réalisé ${stopped} arrêt(s).`
+            : `سالا الماتش! عبدو دخلات عليه ${conceded} أهداف ودار ${stopped} تصدّيات.`;
+        resultElement.textContent = `${summary} ${window.reaction(conceded)}`;
+    };
+
     let goals = Number(localStorage.getItem('abdouGoals')) || 127;
     let saves = Number(localStorage.getItem('abdouSaves')) || 3;
 
@@ -161,9 +171,9 @@
         goalsElement.textContent = goals;
         savesElement.textContent = saves;
 
-        resultElement.textContent =
-            `Match terminé ! Abdou a encaissé ${conceded} buts et réalisé ${stopped} arrêt(s). ${window.reaction(conceded)}`;
-
+        resultElement.dataset.conceded = conceded;
+        resultElement.dataset.stopped = stopped;
+        window.refreshMatchResult();
         resultElement.dataset.n = conceded;
 
         resultElement.classList.remove('result-animation');
@@ -174,6 +184,8 @@
     document.getElementById('reset').addEventListener('click', () => {
         goals = 0; saves = 0;
         localStorage.removeItem('abdouGoals'); localStorage.removeItem('abdouSaves');
+        delete resultElement.dataset.conceded;
+        delete resultElement.dataset.stopped;
         goalsElement.textContent = 0; savesElement.textContent = 0;
         resultElement.textContent = 'Compteurs remis à zéro. Rihab, elle, n\'a rien oublié. 👀';
     });

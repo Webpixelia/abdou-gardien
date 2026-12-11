@@ -28,6 +28,7 @@ Projet familial, sans prétention, fait pour rigoler. 😂
 
 ## ✨ Les petites folies
 
+- 🌍 Site disponible en français et en darija marocaine, avec choix de langue mémorisé
 - 🚨 Bandeau « FLASH INFO » défilant sur toutes les pages
 - 👧 Asmae qui traverse l'écran en courant avec son ballon (cliquer dessus est déconseillé)
 - 🎲 Excuse-o-matic 3000 (Abdou), tableau tactique (Jojo), traducteur d'Asmae
