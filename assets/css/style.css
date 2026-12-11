@@ -787,6 +787,40 @@ footer p + p {
     font-weight: bold;
 }
 
+.episode .character-link {
+    display: table;
+}
+
+.episode-page {
+    overflow-x: hidden;
+}
+
+.episode-scene {
+    background: linear-gradient(145deg, #263b2b, #1c2933);
+}
+
+.scene-note {
+    color: #d0d8dc;
+    font-style: italic;
+}
+
+.episode-ending .dialogue {
+    margin-top: 20px;
+}
+
+.episode-punchline {
+    color: #b6ff00;
+    font-weight: 900;
+}
+
+.episode-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 30px 0;
+}
+
 /* Scène familiale */
 
 .family-scene {

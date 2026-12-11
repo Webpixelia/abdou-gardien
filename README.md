@@ -25,10 +25,12 @@ Projet familial, sans prétention, fait pour rigoler. 😂
 | `son-papa.html` | Jojo et son tableau tactique |
 | `sa-maman.html` | Rihab et son Rihab-mètre |
 | `asmae.html` | Asmae, la petite sœur |
+| `episode-01.html` à `episode-06.html` | Les six épisodes de la famille |
 
 ## ✨ Les petites folies
 
 - 🌍 Site disponible en français et en darija marocaine, avec choix de langue mémorisé
+- 🎬 Six épisodes scénarisés, accessibles depuis la page de la famille
 - 🚨 Bandeau « FLASH INFO » défilant sur toutes les pages
 - 👧 Asmae qui traverse l'écran en courant avec son ballon (cliquer dessus est déconseillé)
 - 🎲 Excuse-o-matic 3000 (Abdou), tableau tactique (Jojo), traducteur d'Asmae
@@ -46,6 +48,12 @@ Abdou/
 ├── son-papa.html
 ├── sa-maman.html
 ├── asmae.html
+├── episode-01.html
+├── episode-02.html
+├── episode-03.html
+├── episode-04.html
+├── episode-05.html
+├── episode-06.html
 └── assets/
     ├── css/style.css
     ├── js/main.js
