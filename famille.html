@@ -25,10 +25,20 @@
         <ul>
             <li><a href="index.html">Accueil</a></li>
             <li><a href="statistiques.html">Statistiques</a></li>
-            <li><a href="famille.html">La famille</a></li>
-            <li><a href="son-papa.html">Jojo</a></li>
-            <li><a href="sa-maman.html">Rihab</a></li>
-            <li><a href="asmae.html" class="nav-new">Asmae ✨</a></li>
+            <li class="nav-dropdown">
+                <details>
+                    <summary>La famille</summary>
+                    <ul class="nav-submenu">
+                        <li><a href="famille.html#personnages">Tous les personnages</a></li>
+                        <li><a href="index.html">Abdou</a></li>
+                        <li><a href="son-papa.html">Jojo</a></li>
+                        <li><a href="sa-maman.html">Rihab</a></li>
+                        <li><a href="asmae.html">Asmae</a></li>
+                        <li><a href="tata-francaise.html">La tata</a></li>
+                        <li><a href="cousin-gamer.html">Le cousin gamer</a></li>
+                    </ul>
+                </details>
+            </li>
         </ul>
     </nav>
 </header>
@@ -40,7 +50,7 @@
     <section class="series-intro">
         <span class="series-label">UNE SÉRIE 100% MAROCAINE</span>
 
-        <h2>Bienvenue chez les Dhermand !</h2>
+        <h2>Bienvenue à Dar Abdou !</h2>
 
         <p>
             Entre les exploits sportifs d'Abdou, les crises de Jojo
@@ -59,7 +69,7 @@
 
     <!-- PERSONNAGES -->
 
-    <section class="cast-section">
+    <section class="cast-section" id="personnages">
 
         <h2>🎭 Les personnages principaux</h2>
 
@@ -181,6 +191,34 @@
                     <p>Plus petite que tout le monde, plus puissante que tout le monde. Le « et demi » est très important.</p>
                     <p class="character-catchphrase">« C'est à moi ! Pourquoi ? Non ! »</p>
                     <a href="asmae.html" class="character-link">Découvrir Asmae →</a>
+                </div>
+            </article>
+
+            <article class="character-card tata-card">
+                <div class="character-image">
+                    <img src="assets/img/tata-francaise-abdou.png" alt="La tata française d'Abdou" loading="lazy">
+                    <span class="character-number">05</span>
+                </div>
+                <div class="character-content">
+                    <span class="character-role">LA TATA</span>
+                    <h3>La tata française</h3>
+                    <p>Elle ne connaît pas encore toutes les règles du foot, mais elle connaît déjà tous les chants pour encourager Abdou.</p>
+                    <p class="character-catchphrase">« Allez Abdou ! Même si tu encaisses, je suis avec toi ! » ❤️</p>
+                    <a href="tata-francaise.html" class="character-link">Découvrir la tata →</a>
+                </div>
+            </article>
+
+            <article class="character-card cousin-card">
+                <div class="character-image">
+                    <img src="assets/img/cousin-gamer.png" alt="Le cousin gamer d'Abdou" loading="lazy">
+                    <span class="character-number">06</span>
+                </div>
+                <div class="character-content">
+                    <span class="character-role">LE COUSIN GAMER</span>
+                    <h3>Le cousin gamer</h3>
+                    <p>Le fils de la tata a choisi son camp : les records, oui, mais surtout ceux qu'on bat devant un écran.</p>
+                    <p class="character-catchphrase">« Son poste préféré : devant l'écran. Son sport préféré : le gaming ! » 🕹️</p>
+                    <a href="cousin-gamer.html" class="character-link">Découvrir le cousin →</a>
                 </div>
             </article>
 
@@ -311,7 +349,7 @@
 
             <div class="speech abdou-speech">
                 <strong>🧤 ABDOU</strong>
-                <p>Allah yster... 😭</p>
+                <p>Chwiya 3lina... 😭</p>
             </div>
 
             <div class="speech asmae-speech">

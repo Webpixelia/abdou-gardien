@@ -20,10 +20,20 @@
         <ul>
             <li><a href="index.html">Accueil</a></li>
             <li><a href="statistiques.html">Statistiques</a></li>
-            <li><a href="famille.html">La famille</a></li>
-            <li><a href="son-papa.html">Jojo</a></li>
-            <li><a href="sa-maman.html">Rihab</a></li>
-            <li><a href="asmae.html" class="nav-new">Asmae ✨</a></li>
+            <li class="nav-dropdown">
+                <details>
+                    <summary>La famille</summary>
+                    <ul class="nav-submenu">
+                        <li><a href="famille.html#personnages">Tous les personnages</a></li>
+                        <li><a href="index.html">Abdou</a></li>
+                        <li><a href="son-papa.html">Jojo</a></li>
+                        <li><a href="sa-maman.html">Rihab</a></li>
+                        <li><a href="asmae.html">Asmae</a></li>
+                        <li><a href="tata-francaise.html">La tata</a></li>
+                        <li><a href="cousin-gamer.html">Le cousin gamer</a></li>
+                    </ul>
+                </details>
+            </li>
         </ul>
     </nav>
 </header>
@@ -31,9 +41,7 @@
 <main>
 
     <section class="family-hero">
-        <div class="character-icon">
-            <img src="assets/img/son-papa.jpg" alt="Jojo">
-        </div>
+        <img src="assets/img/son-papa.jpg" alt="Jojo" class="portrait">
         <span class="character-tag">LE PAPA OFFICIEL</span>
 
         <h2>Voici Jojo !</h2>
